@@ -15,12 +15,17 @@ Here is my text.
 | Joy | A boy smiling | Smiles help heal the soul |
 
 
-|[A boy smiling. ](https://github.com/Olowale10/TechWriting-sample1/blob/main/20230317_015841.jpg)
+![A boy smiling. ](https://github.com/Olowale10/TechWriting-sample1/blob/main/20230317_015841.jpg)
 
 
 ## Heading 2
 
 ### This is joy
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
 
 [olawaleololade10@gmail.com](mailto:olawaleololade10@gmail.com)
 
