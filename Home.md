@@ -2,9 +2,13 @@
 
 Here is my text. 
 
-| col1 | col2 | col3 |
+| Source | Description | Observation |
 --- | --- | ---
-| col1 text | col2 text | col3 text |
+| Concept | Never ending place of disturbance | Not everything can be thought |
+| Joy | A boy smiling | Smiles help heal the soul |
+
+|[An image of a boy smiling. ](https://github.com/Olowale10/TechWriting-sample1/blob/main/20230317_015841.jpg)
+
 
 ## Heading 2
 
