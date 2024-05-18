@@ -7,7 +7,7 @@ Here is my text.
 | Concept | Never ending place of disturbance | Not everything can be thought |
 | Joy | A boy smiling | Smiles help heal the soul |
 
-|[An image of a boy smiling. ](https://github.com/Olowale10/TechWriting-sample1.git)
+
 
 
 
